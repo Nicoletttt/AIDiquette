@@ -110,22 +110,16 @@ class PixelButton extends JButton {
 // Loads files. Order: 1) Base64 text pasted into Embedded.java (online compilers)
 //                     2) a file in an "assets" folder next to the program (laptop)
 class Assets {
-    private static final Map<String, String> EMBEDDED = new HashMap<>();
     private static final Map<String, byte[]> bytesCache = new HashMap<>();
     private static final Map<String, Image> imageCache = new HashMap<>();
-
-    static void embed(String name, String base64) { EMBEDDED.put(name, base64); }
 
     // Raw file bytes (images and sounds), or null if the file doesn't exist
     static byte[] bytes(String name) {
         if (bytesCache.containsKey(name)) return bytesCache.get(name);
         byte[] data = null;
         try {
-            if (EMBEDDED.containsKey(name)) data = Base64.getMimeDecoder().decode(EMBEDDED.get(name));
-            else {
-                File f = new File("assets/" + name);
-                if (f.exists()) data = java.nio.file.Files.readAllBytes(f.toPath());
-            }
+            File f = new File("assets/" + name);
+            if (f.exists()) data = java.nio.file.Files.readAllBytes(f.toPath());
         } catch (Exception ignored) { }
         bytesCache.put(name, data);
         return data;
