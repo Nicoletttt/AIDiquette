@@ -15,9 +15,9 @@ Reña, Aroone Josh M.
 
 </div>
 
-## Overview
+## ⛨ | Overview
 <div align="justify">
-⛨ <b>AIDiquette</b> is an interactive game application designed to teach users the proper procedures for first aiding injured people. It challenges players to complete 3 levels of emergency scenarios to test their first aid knowledge and skills. Upon successfully finishing all levels, the game rewards the player with a Certificate of Completion. The project demonstrates the practical use of game logic, state management, and Object-oriented programming concepts such as encapsulation, inheritance, and polymorphism, alongside proper file handling and modular design.
+✙ <b>AIDiquette</b> is an interactive game application designed to teach users the proper procedures for first aiding injured people. It challenges players to complete 3 levels of emergency scenarios to test their first aid knowledge and skills. Upon successfully finishing all levels, the game rewards the player with a Certificate of Completion. The project demonstrates the practical use of game logic, state management, and Object-oriented programming concepts such as encapsulation, inheritance, and polymorphism, alongside proper file handling and modular design.
   
 </div>
 <br>
@@ -31,7 +31,8 @@ Reña, Aroone Josh M.
 
 <br>
 
-## Features
+
+## ❤️ | Features
 
 - Scenario-based gameplay with 2D pixel-art visuals
 - Three difficulty modes, each with its own emergency scenario
@@ -42,8 +43,9 @@ Reña, Aroone Josh M.
 - Certificate of completion after finishing a scenario
 - Built with Object-Oriented Programming in Java
 
+<br>
 
-## OOP Concepts Used
+## 🗂️ | OOP Concepts Used
 
 | Concept       | Application |
 |---------------|----------------------------|
@@ -97,7 +99,7 @@ Reña, Aroone Josh M.
       </a>
     </td>
     <td align="center">
-      <b>Aronne Josh Rafia</b><br />
+      <b>Aronne Josh Reña</b><br />
       <a href="https://github.com/IcedTeeth">
         <img src="https://img.shields.io/badge/GitHub-IcedTeeth-black?logo=github" alt="GitHub" />
       </a>
