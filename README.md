@@ -44,12 +44,57 @@ A Java-based application that will teach basic first aid through an interactive,
 - **Multiple-choice only:** Players pick from buttons and cannot type commands, perform physical actions, or improvise.
 
 ## Team Members
-norMe's - Team 10
-| Name | Role | GitHub |
-|------|------|--------|
-| Victoria Nicole Liceralde | Coding, Game Testing, In-game Visual Design, Sprite Animation | Nicoletttt |
-| Kurt Russell Jovero | Coding, Game Testing, In-game Visual Design, Visual Design Draft | KurtRussellJ |
-| Aronne Josh Reña | Coding, Game Testing, In-game Dialogue, Audio Editing | IcedTeeth |
+**norMe's - Team 10**
+
+<table align="center">
+  <tr>
+    <td align="center" width="33%">
+      <!-- Victoria's Image (Replace link) -->
+      <img src="https://via.placeholder.com/150" width="120" alt="Victoria Nicole Liceralde" style="border-radius: 50%;" />
+    </td>
+    <td align="center" width="33%">
+      <!-- IMAGE (Kurt) -->
+      <!-- Make sure to upload your picture to GitHub and change './profile.jpg' to the correct filename -->
+      <img src="./profile.jpg" width="120" alt="Kurt Russell Jovero" style="border-radius: 50%;" />
+    </td>
+    <td align="center" width="33%">
+      <!-- Aronne's Image (Replace link) -->
+      <img src="https://via.placeholder.com/150" width="120" alt="Aronne Josh Rafia" style="border-radius: 50%;" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <b>Victoria Nicole Liceralde</b><br />
+      <a href="https://github.com/Nicoletttt">
+        <img src="https://img.shields.io/badge/GitHub-Nicoletttt-black?logo=github" alt="GitHub" />
+      </a>
+    </td>
+    <td align="center">
+      <b>Kurt Russell Jovero</b><br />
+      <a href="https://github.com/joverokurtrussell-lgtm">
+        <img src="https://img.shields.io/badge/GitHub-joverokurtrussell--lgtm-black?logo=github" alt="GitHub" />
+      </a>
+    </td>
+    <td align="center">
+      <b>Aronne Josh Rafia</b><br />
+      <a href="https://github.com/IcedTeeth">
+        <img src="https://img.shields.io/badge/GitHub-IcedTeeth-black?logo=github" alt="GitHub" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      Coding, Game Testing, In-game Visual Design, Sprite Animation
+    </td>
+    <td align="center">
+      Coding, Game Testing, In-game Visual Design, Visual Design Draft
+    </td>
+    <td align="center">
+      Coding, Game Testing, In-game Dialogue, Audio Editing
+    </td>
+  </tr>
+</table>
+
 
 ## Project Status
 
