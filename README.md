@@ -1,14 +1,35 @@
-# AIDiquette
-### Learning Proper First Aid Procedures Through Scenario-Based Gameplay
+<div align="center">
 
-A Java-based application that will teach basic first aid through an interactive, scenario-based game where players learn to choose the correct treatment for injured patients. Inspired by first aid training of Philippine Red Cross.
+<h1 style="color: #FFD700">⛑️ <i><b>AIDiquette</b></i> 🧰</h1>
 
-# Game Overview
+<h3><b><i>Learn it. Live it. Save a life.</i></b> 🩸🚑</h3>
 
-- Genre: Educational Game, Simulation (Scenario-Based)
-- Language: Java
-- Course: OOP101 -Object Oriented Programming
-- Section: CS-2103
+**Your interactive first aid simulator game.**
+
+<br>
+
+<b>CS 2103</b><br>
+Jovero, Kurt Russell M.<br>
+Licerade, Victoria Nicole L.<br>
+Reña, Aroone Josh M.
+
+</div>
+
+## Overview
+<div align="justify">
+⛨ <b>AIDiquette</b> is an interactive game application designed to teach users the proper procedures for first aiding injured people. It challenges players to complete 3 levels of emergency scenarios to test their first aid knowledge and skills. Upon successfully finishing all levels, the game rewards the player with a Certificate of Completion. The project demonstrates the practical use of game logic, state management, and Object-oriented programming concepts such as encapsulation, inheritance, and polymorphism, alongside proper file handling and modular design.
+  
+</div>
+<br>
+
+
+⛑️<b>Players can:</b><br>
+➕ Play through 3 challenging levels simulating real-life first aid scenarios.<br>
+🩺 Learn and apply the proper steps to aid injured people.<br>
+🏆 Earn a Certificate of Completion by finishing all levels.<br>
+📜 Click the in-game button to view and claim their well-earned certificate
+
+<br>
 
 ## Features
 
