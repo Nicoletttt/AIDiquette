@@ -118,6 +118,20 @@ Reña, Aroone Josh M.
   </tr>
 </table>
 
+## 𝑨𝒄𝒌𝒏𝒐𝒘𝒍𝒆𝒅𝒈𝒆𝒎𝒆𝒏𝒕
+<div align="justify">
+  We extend our profound gratitude to our Object-Oriented Programming (CS 2103) instructor, <b>Ms. Fatima Marie Agdon, MSCS</b>, for her invaluable mentorship and unwavering support throughout this project. Her expertise and guidance were instrumental in helping us navigate complex technical challenges and bring our vision to life. We also extend our deepest appreciation to the <b>norME's</b> team. This project is a testament to our collective synergy and relentless dedication—from meticulously crafting the pixel art, patient sprites, and injury animations to debugging the game logic and refining the user interface for an immersive gameplay experience.
+
+</div>
+<br>
+
+## 𝑫𝑰𝑺𝑪𝑳𝑨𝑰𝑴𝑬𝑹
+<div align="justify">
+  This software, including its custom pixel art assets, user interface, and gameplay mechanics, was developed strictly for educational purposes as part of the academic requirements for the Object-Oriented Programming course. Furthermore, all medical scenarios, patient simulations, and close-up injury graphics depicted within the game are entirely fictional and are intended solely for academic demonstration. Unauthorized reproduction or commercial distribution of this project is strictly prohibited.
+<b>© 2026 norME's. All rights reserved.</b>
+
+</div>
+<br>
 
 ## Project Status
 
