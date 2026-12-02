@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1 style="color: #FFD700">⛑️ <i><b>AIDiquette</b></i> 🧰</h1>
+<h1 style="color: #FFD700">⛑️ <i><b>𝐀𝐈𝐃𝐢𝐪𝐮𝐞𝐭𝐭𝐞</b></i> 🧰</h1>
 
 <h3><b><i>Learn it. Live it. Save a life.</i></b> 🩸🚑</h3>
 
@@ -15,7 +15,8 @@ Reña, Aroone Josh M.
 
 </div>
 
-## ⛨ | Overview
+## ⛨ |  𝑶𝑽𝑬𝑹𝑽𝑰𝑬𝑾
+
 <div align="justify">
 ✙ <b>AIDiquette</b> is an interactive game application designed to teach users the proper procedures for first aiding injured people. It challenges players to complete 3 levels of emergency scenarios to test their first aid knowledge and skills. Upon successfully finishing all levels, the game rewards the player with a Certificate of Completion. The project demonstrates the practical use of game logic, state management, and Object-oriented programming concepts such as encapsulation, inheritance, and polymorphism, alongside proper file handling and modular design.
   
@@ -23,7 +24,7 @@ Reña, Aroone Josh M.
 <br>
 
 
-⛑️<b>Players can:</b><br>
+⛑️<b></b>𝓟𝓵𝓪𝔂𝓮𝓻𝓼 𝓬𝓪𝓷:<br>
 ➕ Play through 3 challenging levels simulating real-life first aid scenarios.<br>
 🩺 Learn and apply the proper steps to aid injured people.<br>
 🏆 Earn a Certificate of Completion by finishing all levels.<br>
@@ -32,7 +33,7 @@ Reña, Aroone Josh M.
 <br>
 
 
-## ❤️ | Features
+## ❤️ | 𝐅𝐞𝐚𝐭𝐮𝐫𝐞𝐬
 
 - Scenario-based gameplay with 2D pixel-art visuals
 - Three difficulty modes, each with its own emergency scenario
@@ -57,17 +58,22 @@ Reña, Aroone Josh M.
 | Abstraction          | The parent scenario and screen classes set what each one must have, while the details are left to each scenario or screen |
 | Exception Handling   | Missing files or wrong inputes, like an empty name or invalid age, show a friendly message instead of crashing the game |
 | Arrays/Data Handling | Store the scenarios, questions, answer choices, hints, and hearts |
+<br>
 
-## Project Limitations
+## 𝑷𝒓𝒐𝒋𝒆𝒄𝒕 𝑳𝒊𝒎𝒊𝒕𝒂𝒕𝒊𝒐𝒏𝒔
 
 - **Only three injury types:** Burned skin, open wound, and severed arm. Other emergencies are not covered.
 - **One scenario per difficulty level:** Each mode has a single fixed case, so replaying it repeats the same steps.
 - **Simplified first aid procedures:** The steps are basic and shortened for gameplay. They don't cover every real-life variation.
 - **Not a replacement for formal training:** The game supports learning but does not certify anyone in first aid.
 - **Multiple-choice only:** Players pick from buttons and cannot type commands, perform physical actions, or improvise.
+<br>
 
-## Team Members
-**norMe's - Team 10**
+## 𝑻𝒆𝒂𝒎 𝑴𝒆𝒎𝒃𝒆𝒓𝒔
+
+<div align="center">
+<h3><b>𝐧𝐨𝐫𝐌𝐞'𝐬 - 𝐓𝐞𝐚𝐦 𝟏𝟎</b></h3>
+</div>
 
 <table align="center">
   <tr>
@@ -133,6 +139,7 @@ Reña, Aroone Josh M.
 </div>
 <br>
 
-## Project Status
+##
+<br>
+Just as a <b>first aider</b> must remain calm, quick, and precise in critical moments, developing this game taught the <b>norME's</b>  team the true value of <b>resilience</b>, <b>teamwork</b>, and <b>careful problem-solving under pressure</b>. This project represents the culmination of our dedication to <b>Object-Oriented Programming</b> and our shared vision of creating an <b>engaging</b>, <b>educational experience</b>. To our instructor,<b> Ms. Fatima Marie Agdon</b>, and to every reader and player who took the time to explore our scenarios: maraming salamat. Thank you for stepping into the shoes of a first responder with us. We hope you enjoyed the journey as much as we enjoyed building it, and we hope it inspires others to act with care and courage—both in the game and in the real world.
 
-The project is currently **in development** for OOP 101 - Object-Oriented Programming course at Batangas State University, Alangilan Campus, for the First Semester of Academic Year 2026-2027. Features may be changed depending on the development of the game.
