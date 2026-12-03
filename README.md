@@ -1,6 +1,5 @@
 <div align="center">
-
-<h1 style="color: #FFD700">⛑️ <i><b>𝐀𝐈𝐃𝐢𝐪𝐮𝐞𝐭𝐭𝐞</b></i> 🧰</h1>
+<h1 style="color: #FFD700">⛑️   <i><b>   𝐀𝐈𝐃𝐢𝐪𝐮𝐞𝐭𝐭𝐞   </b></i>   🧰</h1>
 
 <h3><b><i>Learn it. Live it. Save a life.</i></b> 🩸🚑</h3>
 
@@ -82,7 +81,7 @@ Reña, Aroone Josh M.
 <br>
 
 
-## ♨ ┊ 𝑱𝒂𝒗𝒂 𝒂𝒏𝒅 𝑶𝒃𝒋𝒆𝒄𝒕-𝒐𝒓𝒊𝒆𝒏𝒕𝒆𝒅 𝑷𝒓𝒊𝒏𝒄𝒊𝒑𝒍𝒆𝒔 𝑼𝒔𝒆𝒅
+## ♨ ┊ 𝑱𝒂𝒗𝒂 𝒂𝒏𝒅 𝑶𝑶𝑷 𝑪𝒐𝒏𝒄𝒆𝒑𝒕𝒔 𝑨𝒑𝒑𝒍𝒊𝒆𝒅
 
 <table>
   <tr>
@@ -308,6 +307,11 @@ for (int i = 0; i &lt; total; i++) {
 <br>
 
 
+## 📊 𝑼𝑴𝑳 𝑫𝒊𝒂𝒈𝒓𝒂𝒎
+
+![AIDiquette UML Diagram](docs/UML_Diagram.svg)
+
+<br>
 
 ## 𝑷𝒓𝒐𝒋𝒆𝒄𝒕 𝑳𝒊𝒎𝒊𝒕𝒂𝒕𝒊𝒐𝒏𝒔
 
@@ -370,22 +374,35 @@ for (int i = 0; i &lt; total; i++) {
 
 <br>
 
-## 𝑨𝒄𝒌𝒏𝒐𝒘𝒍𝒆𝒅𝒈𝒆𝒎𝒆𝒏𝒕
+## 🙏 𝑨𝒄𝒌𝒏𝒐𝒘𝒍𝒆𝒅𝒈𝒆𝒎𝒆𝒏𝒕
 <div align="justify">
   We extend our profound gratitude to our Object-Oriented Programming (CS 2103) instructor, <b>Ms. Fatima Marie Agdon, MSCS</b>, for her invaluable mentorship and unwavering support throughout this project. Her expertise and guidance were instrumental in helping us navigate complex technical challenges and bring our vision to life. We also extend our deepest appreciation to the <b>norME's</b> team. This project is a testament to our collective synergy and relentless dedication—from meticulously crafting the pixel art, patient sprites, and injury animations to debugging the game logic and refining the user interface for an immersive gameplay experience.
 
 </div>
+
+
+
 <br>
-
-## 𝑫𝑰𝑺𝑪𝑳𝑨𝑰𝑴𝑬𝑹
-<div align="justify">
-  This software, including its custom pixel art assets, user interface, and gameplay mechanics, was developed strictly for educational purposes as part of the academic requirements for the Object-Oriented Programming course. Furthermore, all medical scenarios, patient simulations, and close-up injury graphics depicted within the game are entirely fictional and are intended solely for academic demonstration. Unauthorized reproduction or commercial distribution of this project is strictly prohibited.
-<b>© 2026 norME's. All rights reserved.</b>
-
-</div>
 <br>
 
 ##
+<div align="center" style="margin-bottom: 15px;">
+  <h3 style="border-bottom: none; margin-bottom: 5px; color: #ffffff;">⛑️ 𝐀𝐈𝐃𝐢𝐪𝐮𝐞𝐭𝐭𝐞: 𝑳𝒆𝒂𝒓𝒏 𝒊𝒕. 𝑳𝒊𝒗𝒆 𝒊𝒕. 𝑺𝒂𝒗𝒆 𝒂 𝒍𝒊𝒇𝒆. 🩸🚑</h3>
+</div>
+
 <br>
+
 Just as a <b>first aider</b> must remain calm, quick, and precise in critical moments, developing this game taught the <b>norME's</b>  team the true value of <b>resilience</b>, <b>teamwork</b>, and <b>careful problem-solving under pressure</b>. This project represents the culmination of our dedication to <b>Object-Oriented Programming</b> and our shared vision of creating an <b>engaging</b>, <b>educational experience</b>. To our instructor,<b> Ms. Fatima Marie Agdon</b>, and to every reader and player who took the time to explore our scenarios: maraming salamat. Thank you for stepping into the shoes of a first responder with us. We hope you enjoyed the journey as much as we enjoyed building it, and we hope it inspires others to act with care and courage—both in the game and in the real world.
+
+<br>
+
+
+
+
+
+## ⚠️ 𝑫𝑰𝑺𝑪𝑳𝑨𝑰𝑴𝑬𝑹
+<div align="justify">
+  This software, including its custom pixel art assets, user interface, and gameplay mechanics, was developed strictly for educational purposes as part of the academic requirements for the Object-Oriented Programming course. Furthermore, all medical scenarios, patient simulations, and close-up injury graphics depicted within the game are entirely fictional and are intended solely for academic demonstration. Unauthorized reproduction or commercial distribution of this project is strictly prohibited.
+<b>© 2026 norME's. All rights reserved.</b>
+</div>
 
