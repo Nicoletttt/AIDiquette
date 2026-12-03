@@ -45,7 +45,44 @@ Reña, Aroone Josh M.
 
 <br>
 
-## ♨ ┊ 𝑶𝒃𝒋𝒆𝒄𝒕-𝒐𝒓𝒊𝒆𝒏𝒕𝒆𝒅 𝑷𝒓𝒊𝒏𝒄𝒊𝒑𝒍𝒆𝒔
+
+## 🎮  𝐒𝐀𝐌𝐏𝐋𝐄 𝐆𝐀𝐌𝐄𝐏𝐋𝐀𝐘  ▰▰▰▱
+<table align="center" border="1" cellpadding="10" cellspacing="0" style="border-collapse: collapse; text-align: center; width: 100%;">
+  <tr>
+    <td align="center" width="50%" style="vertical-align: top;">
+      <b>Title Screen</b><br><br>
+      <img src="screenshots/menu_screen.jpg" width="400" alt="Title screen" style="max-width: 100%; border-radius: 10px;">
+    </td>
+    <td align="center" width="50%" style="vertical-align: top;">
+      <b>Gender Screen</b><br><br>
+      <img src="screenshots/gender_screen.jpg" width="400" alt="Gender screen" style="max-width: 100%; border-radius: 10px;">
+    </td>
+  </tr>
+  <tr>
+    <td align="center" style="vertical-align: top;">
+      <b>Set Up Screen</b><br><br>
+      <img src="screenshots/setup_screen.jpg" width="400" alt="Set up screen" style="max-width: 100%; border-radius: 10px;">
+    </td>
+    <td align="center" style="vertical-align: top;">
+      <b>Mode Screen</b><br><br>
+      <img src="screenshots/mode_screen.jpg" width="400" alt="Mode screen" style="max-width: 100%; border-radius: 10px;">
+    </td>
+  </tr>
+  <tr>
+    <td align="center" style="vertical-align: top;">
+      <b>Gameplay Screen</b><br><br>
+      <img src="screenshots/game_screen.jpg" width="400" alt="Gameplay screen" style="max-width: 100%; border-radius: 10px;">
+    </td>
+    <td align="center" style="vertical-align: top;">
+      <b>Certificate Screen</b><br><br>
+      <img src="screenshots/certificate_screen.jpg" width="400" alt="Certificate screen" style="max-width: 100%; border-radius: 10px;">
+    </td>
+  </tr>
+</table>
+<br>
+
+
+## ♨ ┊ 𝑱𝒂𝒗𝒂 𝒂𝒏𝒅 𝑶𝒃𝒋𝒆𝒄𝒕-𝒐𝒓𝒊𝒆𝒏𝒕𝒆𝒅 𝑷𝒓𝒊𝒏𝒄𝒊𝒑𝒍𝒆𝒔 𝑼𝒔𝒆𝒅
 
 <table>
   <tr>
@@ -271,42 +308,6 @@ for (int i = 0; i &lt; total; i++) {
 <br>
 
 
-## 🎮 ┊ 𝑺𝑨𝑴𝑷𝑳𝑬 𝑶𝑼𝑻𝑷𝑼𝑻 ▰▰▰▱
-<table align="center" border="1" cellpadding="10" cellspacing="0" style="border-collapse: collapse; text-align: center; width: 100%;">
-  <tr>
-    <td align="center" width="50%" style="vertical-align: top;">
-      <b>Title Screen</b><br><br>
-      <img src="screenshots/menu_screen.jpg" width="400" alt="Title screen" style="max-width: 100%; border-radius: 10px;">
-    </td>
-    <td align="center" width="50%" style="vertical-align: top;">
-      <b>Gender Screen</b><br><br>
-      <img src="screenshots/gender_screen.jpg" width="400" alt="Gender screen" style="max-width: 100%; border-radius: 10px;">
-    </td>
-  </tr>
-  <tr>
-    <td align="center" style="vertical-align: top;">
-      <b>Set Up Screen</b><br><br>
-      <img src="screenshots/setup_screen.jpg" width="400" alt="Set up screen" style="max-width: 100%; border-radius: 10px;">
-    </td>
-    <td align="center" style="vertical-align: top;">
-      <b>Mode Screen</b><br><br>
-      <img src="screenshots/mode_screen.jpg" width="400" alt="Mode screen" style="max-width: 100%; border-radius: 10px;">
-    </td>
-  </tr>
-  <tr>
-    <td align="center" style="vertical-align: top;">
-      <b>Gameplay Screen</b><br><br>
-      <img src="screenshots/game_screen.jpg" width="400" alt="Gameplay screen" style="max-width: 100%; border-radius: 10px;">
-    </td>
-    <td align="center" style="vertical-align: top;">
-      <b>Certificate Screen</b><br><br>
-      <img src="screenshots/certificate_screen.jpg" width="400" alt="Certificate screen" style="max-width: 100%; border-radius: 10px;">
-    </td>
-  </tr>
-</table>
-
-<br>
-
 
 ## 𝑷𝒓𝒐𝒋𝒆𝒄𝒕 𝑳𝒊𝒎𝒊𝒕𝒂𝒕𝒊𝒐𝒏𝒔
 
@@ -324,7 +325,6 @@ for (int i = 0; i &lt; total; i++) {
 
 <table align="center" border="1" cellpadding="10" cellspacing="0" style="border-collapse: collapse; width: 100%; text-align: center;">
   <tr>
-    <!-- ROW 1: All Images (Centered) -->
     <td width="33%" align="center" style="text-align: center; vertical-align: middle;">
       <img src="static/nicole.jpg" alt="Victoria Nicole Liceralde" width="130" height="130" style="object-fit: cover; border-radius: 10px; display: block; margin: 0 auto;">
     </td>
@@ -336,7 +336,6 @@ for (int i = 0; i &lt; total; i++) {
     </td>
   </tr>
   <tr>
-    <!-- ROW 2: Names & GitHub Icons (Centered) -->
     <td align="center" style="text-align: center; vertical-align: middle;">
       <b>Victoria Nicole Liceralde</b>&nbsp;
       <a href="https://github.com/Nicoletttt" target="_blank" title="Victoria's GitHub">
@@ -357,7 +356,6 @@ for (int i = 0; i &lt; total; i++) {
     </td>
   </tr>
   <tr>
-    <!-- ROW 3: Roles (Centered) -->
     <td align="center" style="font-size: 0.9em; text-align: center; vertical-align: top;">
       Coding, Game Testing, In-game<br>Visual Design, Sprite Animation
     </td>
