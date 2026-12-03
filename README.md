@@ -9,8 +9,8 @@
 
 <b>CS 2103</b><br>
 Jovero, Kurt Russell M.<br>
-Licerade, Victoria Nicole L.<br>
-Reña, Aroone Josh M.
+Licerade, Victoria Nicole I.<br>
+Reña, Aronne Josh M.
 
 </div>
 
@@ -277,8 +277,9 @@ for (int i = 0; i &lt; total; i++) {
 </table>
 
 <pre><code>AIDiquette
-├─ assets/        pictures and sounds
-├─ docs/          
+├─ assets/        pixel assets and sounds
+├─ docs/          proposal paper and UML diagram
+├─ screenshots/   pictures for README.md
 └─ src/           source code (folders above)</code></pre>
 
 <br>
@@ -330,13 +331,13 @@ for (int i = 0; i &lt; total; i++) {
 <table align="center" border="1" cellpadding="10" cellspacing="0" style="border-collapse: collapse; width: 100%; text-align: center;">
   <tr>
     <td width="33%" align="center" style="text-align: center; vertical-align: middle;">
-      <img src="static/nicole.jpg" alt="Victoria Nicole Liceralde" width="130" height="130" style="object-fit: cover; border-radius: 10px; display: block; margin: 0 auto;">
+      <img src="screenshots/nicole.jpg" alt="Victoria Nicole Liceralde" width="130" height="130" style="object-fit: cover; border-radius: 10px; display: block; margin: 0 auto;">
     </td>
     <td width="33%" align="center" style="text-align: center; vertical-align: middle;">
-      <img src="static/kurt.jpg" alt="Kurt Russell Jovero" width="130" height="130" style="object-fit: cover; border-radius: 10px; display: block; margin: 0 auto;">
+      <img src="screenshots/kurt.jpg" alt="Kurt Russell Jovero" width="130" height="130" style="object-fit: cover; border-radius: 10px; display: block; margin: 0 auto;">
     </td>
     <td width="33%" align="center" style="text-align: center; vertical-align: middle;">
-      <img src="static/aronne.jpg" alt="Aronne Josh Refia" width="130" height="130" style="object-fit: cover; border-radius: 10px; display: block; margin: 0 auto;">
+      <img src="screenshots/aronne.jpg" alt="Aronne Josh Reña" width="130" height="130" style="object-fit: cover; border-radius: 10px; display: block; margin: 0 auto;">
     </td>
   </tr>
   <tr>
@@ -353,7 +354,7 @@ for (int i = 0; i &lt; total; i++) {
       </a>
     </td>
     <td align="center" style="text-align: center; vertical-align: middle;">
-      <b>Aronne Josh Refia</b>&nbsp;
+      <b>Aronne Josh Reña</b>&nbsp;
       <a href="https://github.com/Klaus-19" target="_blank" title="Aronne's GitHub">
         <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" alt="GitHub" width="20" height="20" style="vertical-align: middle;">
       </a>
