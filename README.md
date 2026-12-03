@@ -1,6 +1,10 @@
 <div align="center">
 <h1 style="color: #FFD700">⛑️   <i><b>   𝐀𝐈𝐃𝐢𝐪𝐮𝐞𝐭𝐭𝐞   </b></i>   🧰</h1>
 
+<br>
+<img src="screenshots/game_title.gif" alt="AIDiquette title screen animation" width="520">
+<br>
+
 <h3><b><i>Learn it. Live it. Save a life.</i></b> 🩸🚑</h3>
 
 **Your interactive first aid simulator game.**
@@ -9,7 +13,7 @@
 
 <b>CS 2103</b><br>
 Jovero, Kurt Russell M.<br>
-Licerade, Victoria Nicole I.<br>
+Liceralde, Victoria Nicole I.<br>
 Reña, Aronne Josh M.
 
 </div>
@@ -22,11 +26,11 @@ Reña, Aronne Josh M.
 </div>
 <br>
 
-⛑️<b></b>𝓟𝓵𝓪𝔂𝓮𝓻𝓼 𝓬𝓪𝓷:<br>
+⛑️𝓟𝓵𝓪𝔂𝓮𝓻𝓼 𝓬𝓪𝓷:<br>
 ➕ Play through 3 challenging levels simulating real-life first aid scenarios.<br>
 🩺 Learn and apply the proper steps to aid injured people.<br>
 🏆 Earn a Certificate of Completion by finishing all levels.<br>
-📜 Click the in-game button to view and claim their well-earned certificate
+📜 Click the in-game button to view and claim your well-earned certificate
 
 <br>
 
@@ -277,7 +281,7 @@ for (int i = 0; i &lt; total; i++) {
 </table>
 
 <pre><code>AIDiquette
-├─ assets/        pixel assets and sounds
+├─ assets/        pixel art and optional WAV sounds (built-in sounds play if none are added)
 ├─ docs/          proposal paper and UML diagram
 ├─ screenshots/   pictures for README.md
 └─ src/           source code (folders above)</code></pre>
@@ -310,7 +314,9 @@ for (int i = 0; i &lt; total; i++) {
 
 ## 📊 𝑼𝑴𝑳 𝑫𝒊𝒂𝒈𝒓𝒂𝒎
 
-![AIDiquette UML Diagram](docs/UML_Diagram.svg)
+[![AIDiquette UML Diagram](docs/UML_Diagram.svg)](docs/UML_Diagram.svg)
+
+*Click the diagram to open it full size.*
 
 <br>
 
@@ -319,7 +325,7 @@ for (int i = 0; i &lt; total; i++) {
 - **Only three injury types:** Burned skin, open wound, and broken bone. Other emergencies are not covered.
 - **One scenario per difficulty level:** Each mode has a single fixed case, so replaying it repeats the same steps.
 - **Simplified first aid procedures:** The steps are basic and shortened for gameplay. They don't cover every real-life variation.
-- **Not a replacement for formal training:** The game supports learning but does not certify anyone in first aid.
+- **Not a replacement for formal training:** The game supports learning but does not certify anyone in first aid. The Certificate of Completion only shows that the player finished the game. It is not an official first aid certification.
 - **Multiple-choice only:** Players pick from buttons and cannot type commands, perform physical actions, or improvise.
 <br>
 
@@ -386,7 +392,6 @@ for (int i = 0; i &lt; total; i++) {
 <br>
 <br>
 
-##
 <div align="center" style="margin-bottom: 15px;">
   <h3 style="border-bottom: none; margin-bottom: 5px; color: #ffffff;">⛑️ 𝐀𝐈𝐃𝐢𝐪𝐮𝐞𝐭𝐭𝐞: 𝑳𝒆𝒂𝒓𝒏 𝒊𝒕. 𝑳𝒊𝒗𝒆 𝒊𝒕. 𝑺𝒂𝒗𝒆 𝒂 𝒍𝒊𝒇𝒆. 🩸🚑</h3>
 </div>
@@ -417,4 +422,3 @@ Just as a <b>first aider</b> must remain calm, quick, and precise in critical mo
 - https://www.slideshare.net/slideshow/bls-and-first-aid-pnrc/266119637
 - https://www.msdmanuals.com/home/injuries-and-poisoning/first-aid/first-aid-for-cuts-scrapes-and-wounds
 - https://caro.doh.gov.ph/wp-content/uploads/2014/09/burns.pdf
-
