@@ -166,7 +166,7 @@ reg("result", new ResultScreen(this));</code></pre>
 
 ## 𝑷𝒓𝒐𝒋𝒆𝒄𝒕 𝑳𝒊𝒎𝒊𝒕𝒂𝒕𝒊𝒐𝒏𝒔
 
-- **Only three injury types:** Burned skin, open wound, and severed arm. Other emergencies are not covered.
+- **Only three injury types:** Burned skin, open wound, and broken bone. Other emergencies are not covered.
 - **One scenario per difficulty level:** Each mode has a single fixed case, so replaying it repeats the same steps.
 - **Simplified first aid procedures:** The steps are basic and shortened for gameplay. They don't cover every real-life variation.
 - **Not a replacement for formal training:** The game supports learning but does not certify anyone in first aid.
