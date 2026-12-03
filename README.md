@@ -395,7 +395,7 @@ for (int i = 0; i &lt; total; i++) {
 
 Just as a <b>first aider</b> must remain calm, quick, and precise in critical moments, developing this game taught the <b>norME's</b>  team the true value of <b>resilience</b>, <b>teamwork</b>, and <b>careful problem-solving under pressure</b>. This project represents the culmination of our dedication to <b>Object-Oriented Programming</b> and our shared vision of creating an <b>engaging</b>, <b>educational experience</b>. To our instructor,<b> Ms. Fatima Marie Agdon</b>, and to every reader and player who took the time to explore our scenarios: maraming salamat. Thank you for stepping into the shoes of a first responder with us. We hope you enjoyed the journey as much as we enjoyed building it, and we hope it inspires others to act with care and courage—both in the game and in the real world.
 
-<br>
+<br> 
 
 
 
@@ -406,4 +406,15 @@ Just as a <b>first aider</b> must remain calm, quick, and precise in critical mo
   This software, including its custom pixel art assets, user interface, and gameplay mechanics, was developed strictly for educational purposes as part of the academic requirements for the Object-Oriented Programming course. Furthermore, all medical scenarios, patient simulations, and close-up injury graphics depicted within the game are entirely fictional and are intended solely for academic demonstration. Unauthorized reproduction or commercial distribution of this project is strictly prohibited.
 <b>© 2026 norME's. All rights reserved.</b>
 </div>
+
+<br>
+
+<br>
+
+
+## 𝐑𝐄𝐅𝐄𝐑𝐄𝐍𝐂𝐄
+- https://www.redcross.org/take-a-class/resources/learn-first-aid/wounds
+- https://www.slideshare.net/slideshow/bls-and-first-aid-pnrc/266119637
+- https://www.msdmanuals.com/home/injuries-and-poisoning/first-aid/first-aid-for-cuts-scrapes-and-wounds
+- https://caro.doh.gov.ph/wp-content/uploads/2014/09/burns.pdf
 
