@@ -45,20 +45,124 @@ Reña, Aroone Josh M.
 
 <br>
 
-## 🗂️ | OOP Concepts Used
+<h2 id="oop">📦 OOP Concepts Applied</h2>
 
-| Concept       | Application |
-|---------------|----------------------------|
-| Classes and Objects  | Each part of the game, like the player, patient, scenario, and questions, is its own class |
-| Methods              | Each class handles its own actions, like losing a heart, checking an answer, or giving a hint |
-| Encapsulation        | Player and patient data are kept private, so they can only be changed in safe ways |
-| Inheritance          | The three scenarios share the same basic setup from one parent scenario class, and all screens share one parent screen class |
-| Polymorphism         | The game runs every scenario and screen the same way, but each one shows its own content |
-| Abstraction          | The parent scenario and screen classes set what each one must have, while the details are left to each scenario or screen |
-| Exception Handling   | Missing files or wrong inputes, like an empty name or invalid age, show a friendly message instead of crashing the game |
-| Arrays/Data Handling | Store the scenarios, questions, answer choices, hints, and hearts |
+<table>
+  <tr>
+    <th width="22%">Concept</th>
+    <th>How AIDiquette uses it</th>
+  </tr>
+  <tr>
+    <td>💊 <b>Encapsulation</b></td>
+    <td><code>Player</code> and <code>Patient</code> keep their data <code>private</code>. Other classes can only change it through methods.</td>
+  </tr>
+  <tr>
+    <td>💖 <b>Abstraction</b></td>
+    <td><code>Scenario</code> and <code>Screen</code> are abstract. They say what each case or screen must have, and the child classes supply the details.</td>
+  </tr>
+  <tr>
+    <td>🔗 <b>Inheritance</b></td>
+    <td>Three scenarios extend <code>Scenario</code>, eight screens extend <code>Screen</code>, and <code>InvalidInputException</code> extends <code>Exception</code>.</td>
+  </tr>
+  <tr>
+    <td>✨ <b>Polymorphism</b></td>
+    <td>The game calls the same methods on every scenario and screen, and each one responds in its own way.</td>
+  </tr>
+  <tr>
+    <td>🚨 <b>Exception Handling</b></td>
+    <td>Wrong input throws a custom exception, and unreadable files are caught so the game keeps running.</td>
+  </tr>
+  <tr>
+    <td>🗂️ <b>Arrays / Data Handling</b></td>
+    <td>Arrays and lists store the scenarios, questions, answer choices, hint lines and heart icons.</td>
+  </tr>
+</table>
 
-<br>
+<h3>💊 Encapsulation</h3>
+<p><i><code>entity/Player.java</code></i>: the hearts are private, so they can only change through <code>loseHeart()</code> and <code>resetHearts()</code>, and never go below zero.</p>
+<pre><code>public class Player {
+    public static final int MAX_HEARTS = 5;
+
+    private String name = "";
+    private int hearts = MAX_HEARTS;
+
+    public int getHearts() { return hearts; }
+
+    // takes away one heart, but never goes below zero
+    public void loseHeart() { if (hearts &gt; 0) hearts--; }
+
+    public boolean isAlive() { return hearts &gt; 0; }
+}</code></pre>
+
+<h3>💖 Abstraction</h3>
+<p><i><code>scenario/Scenario.java</code></i>: every case must write its own version of these three methods.</p>
+<pre><code>public abstract class Scenario {
+    abstract String getSituationText();
+    abstract Patient setupPatient();
+    abstract List&lt;Question&gt; getQuestions();
+}</code></pre>
+<p><i><code>screens/Screen.java</code></i>: every screen must build its own content.</p>
+<pre><code>public abstract class Screen extends JPanel {
+    public abstract void buildScreen();
+}</code></pre>
+
+<h3>🔗 Inheritance</h3>
+<p><i><code>scenario/BurnScenario.java</code></i> and <i><code>screens/ModeScreen.java</code></i>: the children reuse everything from the parent and add their own parts.</p>
+<pre><code>public class BurnScenario extends Scenario {
+    public BurnScenario() {
+        super("Level 1: The Kitchen Accident", new Color(0xFF8C1A));
+    }
+}
+
+public class ModeScreen extends Screen {
+    public ModeScreen(GameFrame f) { super(f); }
+}
+
+public class InvalidInputException extends Exception {
+    public InvalidInputException(String message) { super(message); }
+}</code></pre>
+
+<h3>✨ Polymorphism</h3>
+<p><i><code>scenario/Scenario.java</code></i>: <code>load()</code> works for any scenario, but each one returns its own situation, patient and questions.</p>
+<pre><code>void load() {
+    situationText = getSituationText();
+    patient = setupPatient();
+    questions = getQuestions();
+}</code></pre>
+<p><i><code>scenario/BurnScenario.java</code></i>: the Burn case overrides the abstract method (the other two cases override it differently).</p>
+<pre><code>@Override
+Patient setupPatient() {
+    return new Patient("Aling Rosa", "Hot oil burn", "chef",
+                       "My hand... it's burning! Please help me!");
+}</code></pre>
+<p><i><code>main/GameFrame.java</code></i>: every screen is stored as a <code>Screen</code>, so the window treats all eight the same way.</p>
+<pre><code>reg("title", new TitleScreen(this));
+reg("levels", new ModeScreen(this));
+reg("game", new GameScreen(this));
+reg("result", new ResultScreen(this));</code></pre>
+
+<h3>🚨 Exception Handling</h3>
+<p><i><code>exception/InvalidInputException.java</code> and <code>screens/SetupScreen.java</code></i>: an empty name or an age that isn't a whole number from 8 to 80 throws the custom exception, and the player sees a friendly message.</p>
+<pre><code>static int checkAge(String text) throws InvalidInputException {
+    int years;
+    try {
+        years = Integer.parseInt(text.trim());
+    } catch (NumberFormatException ex) {
+        throw new InvalidInputException("Please type your age as a whole number.");
+    }
+    if (years &lt; 8 || years &gt; 80) throw new InvalidInputException("Age must be from 8 to 80.");
+    return years;
+}</code></pre>
+<pre><code>try {
+    String playerName = checkName(name.getText());
+    int playerAge = checkAge(age.getText());
+    ...
+} catch (InvalidInputException ex) {
+    JOptionPane.showMessageDialog(frame, ex.getMessage());
+}</code></pre>
+<p><i><code>util/ImageLoader.java</code></i>: a picture that can't be read is reported, and the game keeps running.</p>
+<pre><c
+
 
 ## 𝑷𝒓𝒐𝒋𝒆𝒄𝒕 𝑳𝒊𝒎𝒊𝒕𝒂𝒕𝒊𝒐𝒏𝒔
 
