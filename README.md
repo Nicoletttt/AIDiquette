@@ -15,7 +15,7 @@ Reña, Aroone Josh M.
 
 </div>
 
-## ⛨ |  𝑶𝑽𝑬𝑹𝑽𝑰𝑬𝑾
+## ⛨ ┊ 𝑶𝑽𝑬𝑹𝑽𝑰𝑬𝑾
 
 <div align="justify">
 ✙ <b>AIDiquette</b> is an interactive game application designed to teach users the proper procedures for first aiding injured people. It challenges players to complete 3 levels of emergency scenarios to test their first aid knowledge and skills. Upon successfully finishing all levels, the game rewards the player with a Certificate of Completion. The project demonstrates the practical use of game logic, state management, and Object-oriented programming concepts such as encapsulation, inheritance, and polymorphism, alongside proper file handling and modular design.
@@ -32,7 +32,7 @@ Reña, Aroone Josh M.
 <br>
 
 
-## ❤️ | 𝐅𝐞𝐚𝐭𝐮𝐫𝐞𝐬
+## ❤️ ┊ 𝐅𝐞𝐚𝐭𝐮𝐫𝐞𝐬
 
 - Scenario-based gameplay with 2D pixel-art visuals
 - Three difficulty modes, each with its own emergency scenario
@@ -45,7 +45,7 @@ Reña, Aroone Josh M.
 
 <br>
 
-<h2 id="oop">📦 OOP Concepts Applied</h2>
+## ♨ ┊ 𝑶𝒃𝒋𝒆𝒄𝒕-𝒐𝒓𝒊𝒆𝒏𝒕𝒆𝒅 𝑷𝒓𝒊𝒏𝒄𝒊𝒑𝒍𝒆𝒔
 
 <table>
   <tr>
@@ -53,32 +53,32 @@ Reña, Aroone Josh M.
     <th>How AIDiquette uses it</th>
   </tr>
   <tr>
-    <td>💊 <b>Encapsulation</b></td>
+    <td><b>𝐄𝐧𝐜𝐚𝐩𝐬𝐮𝐥𝐚𝐭𝐢𝐨𝐧</b></td>
     <td><code>Player</code> and <code>Patient</code> keep their data <code>private</code>. Other classes can only change it through methods.</td>
   </tr>
   <tr>
-    <td>💖 <b>Abstraction</b></td>
+    <td><b>𝐀𝐛𝐬𝐭𝐫𝐚𝐜𝐭𝐢𝐨𝐧</b></td>
     <td><code>Scenario</code> and <code>Screen</code> are abstract. They say what each case or screen must have, and the child classes supply the details.</td>
   </tr>
   <tr>
-    <td>🔗 <b>Inheritance</b></td>
+    <td><b>𝐈𝐧𝐡𝐞𝐫𝐢𝐭𝐚𝐧𝐜𝐞</b></td>
     <td>Three scenarios extend <code>Scenario</code>, eight screens extend <code>Screen</code>, and <code>InvalidInputException</code> extends <code>Exception</code>.</td>
   </tr>
   <tr>
-    <td>✨ <b>Polymorphism</b></td>
+    <td><b>𝐏𝐨𝐥𝐲𝐦𝐨𝐫𝐩𝐡𝐢𝐬𝐦</b></td>
     <td>The game calls the same methods on every scenario and screen, and each one responds in its own way.</td>
   </tr>
   <tr>
-    <td>🚨 <b>Exception Handling</b></td>
+    <td><b>𝐄𝐱𝐜𝐞𝐩𝐭𝐢𝐨𝐧 𝐇𝐚𝐧𝐝𝐥𝐢𝐧𝐠</b></td>
     <td>Wrong input throws a custom exception, and unreadable files are caught so the game keeps running.</td>
   </tr>
   <tr>
-    <td>🗂️ <b>Arrays / Data Handling</b></td>
+    <td><b>𝐀𝐫𝐫𝐚𝐲𝐬 / 𝐃𝐚𝐭𝐚 𝐇𝐚𝐧𝐝𝐥𝐢𝐧𝐠</b></td>
     <td>Arrays and lists store the scenarios, questions, answer choices, hint lines and heart icons.</td>
   </tr>
 </table>
 
-<h3>💊 Encapsulation</h3>
+<h3>💊 𝑬𝒏𝒄𝒂𝒑𝒔𝒖𝒍𝒂𝒕𝒊𝒐𝒏</h3>
 <p><i><code>entity/Player.java</code></i>: the hearts are private, so they can only change through <code>loseHeart()</code> and <code>resetHearts()</code>, and never go below zero.</p>
 <pre><code>public class Player {
     public static final int MAX_HEARTS = 5;
@@ -94,7 +94,7 @@ Reña, Aroone Josh M.
     public boolean isAlive() { return hearts &gt; 0; }
 }</code></pre>
 
-<h3>💖 Abstraction</h3>
+<h3>🔎 𝑨𝒃𝒔𝒕𝒓𝒂𝒄𝒕𝒊𝒐𝒏</h3>
 <p><i><code>scenario/Scenario.java</code></i>: every case must write its own version of these three methods.</p>
 <pre><code>public abstract class Scenario {
     abstract String getSituationText();
@@ -106,7 +106,7 @@ Reña, Aroone Josh M.
     public abstract void buildScreen();
 }</code></pre>
 
-<h3>🔗 Inheritance</h3>
+<h3>🔗 𝑰𝒏𝒉𝒆𝒓𝒊𝒕𝒂𝒏𝒄𝒆</h3>
 <p><i><code>scenario/BurnScenario.java</code></i> and <i><code>screens/ModeScreen.java</code></i>: the children reuse everything from the parent and add their own parts.</p>
 <pre><code>public class BurnScenario extends Scenario {
     public BurnScenario() {
@@ -122,7 +122,7 @@ public class InvalidInputException extends Exception {
     public InvalidInputException(String message) { super(message); }
 }</code></pre>
 
-<h3>✨ Polymorphism</h3>
+<h3>✨ 𝑷𝒐𝒍𝒚𝒎𝒐𝒓𝒑𝒉𝒊𝒔𝒎</h3>
 <p><i><code>scenario/Scenario.java</code></i>: <code>load()</code> works for any scenario, but each one returns its own situation, patient and questions.</p>
 <pre><code>void load() {
     situationText = getSituationText();
@@ -141,7 +141,7 @@ reg("levels", new ModeScreen(this));
 reg("game", new GameScreen(this));
 reg("result", new ResultScreen(this));</code></pre>
 
-<h3>🚨 Exception Handling</h3>
+<h3>🚨 𝑬𝒙𝒄𝒆𝒑𝒕𝒊𝒐𝒏 𝑯𝒂𝒏𝒅𝒍𝒊𝒏𝒈</h3>
 <p><i><code>exception/InvalidInputException.java</code> and <code>screens/SetupScreen.java</code></i>: an empty name or an age that isn't a whole number from 8 to 80 throws the custom exception, and the player sees a friendly message.</p>
 <pre><code>static int checkAge(String text) throws InvalidInputException {
     int years;
@@ -161,7 +161,151 @@ reg("result", new ResultScreen(this));</code></pre>
     JOptionPane.showMessageDialog(frame, ex.getMessage());
 }</code></pre>
 <p><i><code>util/ImageLoader.java</code></i>: a picture that can't be read is reported, and the game keeps running.</p>
-<pre><c
+<pre><code>try {
+    if (data != null) img = ImageIO.read(new ByteArrayInputStream(data));
+} catch (IOException ex) {
+    System.err.println("Could not load picture " + name + ": " + ex.getMessage());
+}</code></pre>
+
+<h3>🗂️ 𝑨𝒓𝒓𝒂𝒚𝒔 / 𝑫𝒂𝒕𝒂 𝑯𝒂𝒏𝒅𝒍𝒊𝒏𝒈</h3>
+<p><i><code>mechanics/GameManager.java</code></i>: an array holds the three scenarios, and the chosen mode picks one.</p>
+<pre><code>private final Scenario[] scenarios = {
+    new BurnScenario(), new OpenWoundScenario(), new BrokenBoneScenario()
+};
+
+currentScenario = scenarios[n - 1];</code></pre>
+<p><i><code>screens/GameScreen.java</code></i>: an array holds the picture name of each heart on screen.</p>
+<pre><code>private final String[] heartIcons = new String[total];
+
+for (int i = 0; i &lt; total; i++) {
+    heartIcons[i] = i &lt; full ? Art.HEART_FULL : Art.HEART_EMPTY;
+}</code></pre>
+<p><i><code>entity/HintCharacter.java</code></i>: an array holds Lola Pilar's hint lines.</p>
+<pre><code>private final String[] hintLines = {
+    "Hmm... think about what the body really needs right now.",
+    "Easy, dear. Panic hurts them more than it helps.",
+    "When you're unsure, do nothing that could cause more harm."
+};</code></pre>
+
+<br>
+
+
+<h2 id="structure">🛠️ 𝑷𝒓𝒐𝒈𝒓𝒂𝒎 𝑺𝒕𝒓𝒖𝒄𝒕𝒖𝒓𝒆</h2>
+
+<table>
+  <tr>
+    <th>Folder</th>
+    <th>Classes</th>
+    <th>Purpose</th>
+  </tr>
+  <tr>
+    <td><code>main</code></td>
+    <td>Main, GameFrame</td>
+    <td>Starts the game and holds the window</td>
+  </tr>
+  <tr>
+    <td><code>screens</code></td>
+    <td>Screen, TitleScreen, GenderScreen, SetupScreen, ModeScreen, ProcedureScreen, SituationScreen, GameScreen, ResultScreen</td>
+    <td>Everything the player sees</td>
+  </tr>
+  <tr>
+    <td><code>scenario</code></td>
+    <td>Scenario, BurnScenario, OpenWoundScenario, BrokenBoneScenario</td>
+    <td>The three cases</td>
+  </tr>
+  <tr>
+    <td><code>entity</code></td>
+    <td>Player, Patient, HintCharacter</td>
+    <td>The characters and their data</td>
+  </tr>
+  <tr>
+    <td><code>mechanics</code></td>
+    <td>GameManager, Question, Line</td>
+    <td>Game rules and dialogue</td>
+  </tr>
+  <tr>
+    <td><code>ui</code></td>
+    <td>Theme, PixelButton, Sprites, Art, Stage, CertificatePanel, ThanksPanel</td>
+    <td>Drawing and look</td>
+  </tr>
+  <tr>
+    <td><code>util</code></td>
+    <td>ImageLoader, SoundPlayer</td>
+    <td>Pictures and sounds</td>
+  </tr>
+  <tr>
+    <td><code>exception</code></td>
+    <td>InvalidInputException</td>
+    <td>Custom exception for wrong input</td>
+  </tr>
+</table>
+
+<pre><code>AIDiquette
+├─ assets/        pictures and sounds
+├─ docs/          
+└─ src/           source code (folders above)</code></pre>
+
+<br>
+
+
+<h2 id="run">🖥️ 𝐇𝐨𝐰 𝐭𝐨 𝐑𝐮𝐧 𝐭𝐡𝐞 𝐏𝐫𝐨𝐠𝐫𝐚𝐦</h2>
+
+<p><b>Requirement:</b> Java Development Kit (JDK). Open a terminal in the project folder (the one containing <code>src</code> and <code>assets</code>).</p>
+
+<table>
+  <tr>
+    <th width="15%">Step</th>
+    <th>Windows (PowerShell)</th>
+    <th>Mac / Linux</th>
+  </tr>
+  <tr>
+    <td><b>1. Compile</b></td>
+    <td><pre><code>javac -d out (Get-ChildItem -Recurse src -Filter *.java).FullName</code></pre></td>
+    <td><pre><code>javac -d out $(find src -name "*.java")</code></pre></td>
+  </tr>
+  <tr>
+    <td><b>2. Run</b></td>
+    <td colspan="2" align="center"><pre><code>java -cp out main.Main</code></pre></td>
+  </tr>
+</table>
+<br>
+
+
+## 🎮 ┊ 𝑺𝑨𝑴𝑷𝑳𝑬 𝑶𝑼𝑻𝑷𝑼𝑻 ▰▰▰▱
+<table align="center" border="1" cellpadding="10" cellspacing="0" style="border-collapse: collapse; text-align: center; width: 100%;">
+  <tr>
+    <td align="center" width="50%" style="vertical-align: top;">
+      <b>Title Screen</b><br><br>
+      <img src="screenshots/menu_screen.jpg" width="400" alt="Title screen" style="max-width: 100%; border-radius: 10px;">
+    </td>
+    <td align="center" width="50%" style="vertical-align: top;">
+      <b>Gender Screen</b><br><br>
+      <img src="screenshots/gender_screen.jpg" width="400" alt="Gender screen" style="max-width: 100%; border-radius: 10px;">
+    </td>
+  </tr>
+  <tr>
+    <td align="center" style="vertical-align: top;">
+      <b>Set Up Screen</b><br><br>
+      <img src="screenshots/setup_screen.jpg" width="400" alt="Set up screen" style="max-width: 100%; border-radius: 10px;">
+    </td>
+    <td align="center" style="vertical-align: top;">
+      <b>Mode Screen</b><br><br>
+      <img src="screenshots/mode_screen.jpg" width="400" alt="Mode screen" style="max-width: 100%; border-radius: 10px;">
+    </td>
+  </tr>
+  <tr>
+    <td align="center" style="vertical-align: top;">
+      <b>Gameplay Screen</b><br><br>
+      <img src="screenshots/game_screen.jpg" width="400" alt="Gameplay screen" style="max-width: 100%; border-radius: 10px;">
+    </td>
+    <td align="center" style="vertical-align: top;">
+      <b>Certificate Screen</b><br><br>
+      <img src="screenshots/certificate_screen.jpg" width="400" alt="Certificate screen" style="max-width: 100%; border-radius: 10px;">
+    </td>
+  </tr>
+</table>
+
+<br>
 
 
 ## 𝑷𝒓𝒐𝒋𝒆𝒄𝒕 𝑳𝒊𝒎𝒊𝒕𝒂𝒕𝒊𝒐𝒏𝒔
