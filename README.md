@@ -23,7 +23,6 @@ Reña, Aroone Josh M.
 </div>
 <br>
 
-
 ⛑️<b></b>𝓟𝓵𝓪𝔂𝓮𝓻𝓼 𝓬𝓪𝓷:<br>
 ➕ Play through 3 challenging levels simulating real-life first aid scenarios.<br>
 🩺 Learn and apply the proper steps to aid injured people.<br>
@@ -58,6 +57,7 @@ Reña, Aroone Josh M.
 | Abstraction          | The parent scenario and screen classes set what each one must have, while the details are left to each scenario or screen |
 | Exception Handling   | Missing files or wrong inputes, like an empty name or invalid age, show a friendly message instead of crashing the game |
 | Arrays/Data Handling | Store the scenarios, questions, answer choices, hints, and hearts |
+
 <br>
 
 ## 𝑷𝒓𝒐𝒋𝒆𝒄𝒕 𝑳𝒊𝒎𝒊𝒕𝒂𝒕𝒊𝒐𝒏𝒔
@@ -79,16 +79,16 @@ Reña, Aroone Josh M.
   <tr>
     <td align="center" width="33%">
       <!-- Victoria's Image (Replace link) -->
-      <img src="https://via.placeholder.com/150" width="120" alt="Victoria Nicole Liceralde" style="border-radius: 50%;" />
+      <img src="nicole.jpg" width="120" alt="Victoria Nicole Liceralde" style="border-radius: 50%;" />
     </td>
     <td align="center" width="33%">
       <!-- IMAGE (Kurt) -->
       <!-- Make sure to upload your picture to GitHub and change './profile.jpg' to the correct filename -->
-      <img src="./profile.jpg" width="120" alt="Kurt Russell Jovero" style="border-radius: 50%;" />
+      <img src="kurt.jpg" width="120" alt="Kurt Russell Jovero" style="border-radius: 50%;" />
     </td>
     <td align="center" width="33%">
       <!-- Aronne's Image (Replace link) -->
-      <img src="https://via.placeholder.com/150" width="120" alt="Aronne Josh Rafia" style="border-radius: 50%;" />
+      <img src="aronne.jpg" width="120" alt="Aronne Josh Reña" style="border-radius: 50%;" />
     </td>
   </tr>
   <tr>
