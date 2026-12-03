@@ -69,60 +69,60 @@ Reña, Aroone Josh M.
 - **Multiple-choice only:** Players pick from buttons and cannot type commands, perform physical actions, or improvise.
 <br>
 
-## 𝑻𝒆𝒂𝒎 𝑴𝒆𝒎𝒃𝒆𝒓𝒔
-
-<div align="center">
-<h3><b>𝐧𝐨𝐫𝐌𝐞'𝐬 - 𝐓𝐞𝐚𝐦 𝟏𝟎</b></h3>
+## ⚚ 𝑪𝒐𝒏𝒕𝒓𝒊𝒃𝒖𝒕𝒐𝒓𝒔
+<div align="center" style="margin-bottom: 15px;">
+  <h3 style="border-bottom: none; margin-bottom: 5px; color: #ffffff;">𝒏𝒐𝒓𝑴𝑬'𝒔</h3>
 </div>
 
-<table align="center">
+<table align="center" border="1" cellpadding="10" cellspacing="0" style="border-collapse: collapse; width: 100%; text-align: center;">
   <tr>
-    <td align="center" width="33%">
-      <!-- Victoria's Image (Replace link) -->
-      <img src="nicole.jpg" width="120" alt="Victoria Nicole Liceralde" style="border-radius: 50%;" />
+    <!-- ROW 1: All Images (Centered) -->
+    <td width="33%" align="center" style="text-align: center; vertical-align: middle;">
+      <img src="static/nicole.jpg" alt="Victoria Nicole Liceralde" width="130" height="130" style="object-fit: cover; border-radius: 10px; display: block; margin: 0 auto;">
     </td>
-    <td align="center" width="33%">
-      <!-- IMAGE (Kurt) -->
-      <!-- Make sure to upload your picture to GitHub and change './profile.jpg' to the correct filename -->
-      <img src="kurt.jpg" width="120" alt="Kurt Russell Jovero" style="border-radius: 50%;" />
+    <td width="33%" align="center" style="text-align: center; vertical-align: middle;">
+      <img src="static/kurt.jpg" alt="Kurt Russell Jovero" width="130" height="130" style="object-fit: cover; border-radius: 10px; display: block; margin: 0 auto;">
     </td>
-    <td align="center" width="33%">
-      <!-- Aronne's Image (Replace link) -->
-      <img src="aronne.jpg" width="120" alt="Aronne Josh Reña" style="border-radius: 50%;" />
+    <td width="33%" align="center" style="text-align: center; vertical-align: middle;">
+      <img src="static/aronne.jpg" alt="Aronne Josh Refia" width="130" height="130" style="object-fit: cover; border-radius: 10px; display: block; margin: 0 auto;">
     </td>
   </tr>
   <tr>
-    <td align="center">
-      <b>Victoria Nicole Liceralde</b><br />
-      <a href="https://github.com/Nicoletttt">
-        <img src="https://img.shields.io/badge/GitHub-Nicoletttt-black?logo=github" alt="GitHub" />
+    <!-- ROW 2: Names & GitHub Icons (Centered) -->
+    <td align="center" style="text-align: center; vertical-align: middle;">
+      <b>Victoria Nicole Liceralde</b>&nbsp;
+      <a href="https://github.com/Nicoletttt" target="_blank" title="Victoria's GitHub">
+        <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" alt="GitHub" width="20" height="20" style="vertical-align: middle;">
       </a>
     </td>
-    <td align="center">
-      <b>Kurt Russell Jovero</b><br />
-      <a href="https://github.com/joverokurtrussell-lgtm">
-        <img src="https://img.shields.io/badge/GitHub-joverokurtrussell--lgtm-black?logo=github" alt="GitHub" />
+    <td align="center" style="text-align: center; vertical-align: middle;">
+      <b>Kurt Russell Jovero</b>&nbsp;
+      <a href="https://github.com/joverokurtrussell-lgtm" target="_blank" title="Kurt's GitHub">
+        <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" alt="GitHub" width="20" height="20" style="vertical-align: middle;">
       </a>
     </td>
-    <td align="center">
-      <b>Aronne Josh Reña</b><br />
-      <a href="https://github.com/IcedTeeth">
-        <img src="https://img.shields.io/badge/GitHub-IcedTeeth-black?logo=github" alt="GitHub" />
+    <td align="center" style="text-align: center; vertical-align: middle;">
+      <b>Aronne Josh Refia</b>&nbsp;
+      <a href="https://github.com/Klaus-19" target="_blank" title="Aronne's GitHub">
+        <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" alt="GitHub" width="20" height="20" style="vertical-align: middle;">
       </a>
     </td>
   </tr>
   <tr>
-    <td align="center">
-      Coding, Game Testing, In-game Visual Design, Sprite Animation
+    <!-- ROW 3: Roles (Centered) -->
+    <td align="center" style="font-size: 0.9em; text-align: center; vertical-align: top;">
+      Coding, Game Testing, In-game<br>Visual Design, Sprite Animation
     </td>
-    <td align="center">
-      Coding, Game Testing, In-game Visual Design, Visual Design Draft
+    <td align="center" style="font-size: 0.9em; text-align: center; vertical-align: top;">
+      Coding, Game Testing, In-game<br>Visual Design, Visual Design Draft
     </td>
-    <td align="center">
-      Coding, Game Testing, In-game Dialogue, Audio Editing
+    <td align="center" style="font-size: 0.9em; text-align: center; vertical-align: top;">
+      Coding, Game Testing, In-game<br>Dialogue, Audio Editing
     </td>
   </tr>
 </table>
+
+<br>
 
 ## 𝑨𝒄𝒌𝒏𝒐𝒘𝒍𝒆𝒅𝒈𝒆𝒎𝒆𝒏𝒕
 <div align="justify">
