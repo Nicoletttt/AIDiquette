@@ -2,7 +2,7 @@
 <h1 style="color: #FFD700">⛑️   <i><b>   𝐀𝐈𝐃𝐢𝐪𝐮𝐞𝐭𝐭𝐞   </b></i>   🧰</h1>
 
 <br>
-<img src="screenshots/game_title.gif" alt="AIDiquette title screen animation" width="520">
+<img src="screenshots/game_title.gif" alt="AIDiquette title screen animation" width="1000">
 <br>
 
 <h3><b><i>Learn it. Live it. Save a life.</i></b> 🩸🚑</h3>
