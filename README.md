@@ -314,7 +314,7 @@ for (int i = 0; i &lt; total; i++) {
 
 ## 📊 𝑼𝑴𝑳 𝑫𝒊𝒂𝒈𝒓𝒂𝒎
 
-[![AIDiquette UML Diagram](docs/UML_Diagram.svg)](docs/UML_Diagram.svg)
+[![AIDiquette UML Diagram](docs/UML_Diagram.png)](docs/UML_Diagram.png)
 
 *Click the diagram to open it full size.*
 
